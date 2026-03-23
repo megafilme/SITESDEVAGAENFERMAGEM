@@ -1,4 +1,5 @@
 import { useState, useEffect, useMemo } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { vagasIniciais, Vaga, VagaCategoria } from './data/vagas';
 
 const STATUS_OPTIONS = [
@@ -649,6 +650,7 @@ export default function App() {
           Telefones e endereços verificados. Os dados são salvos no seu navegador (localStorage).
         </p>
       </footer>
+      <SpeedInsights />
     </div>
   );
 }
